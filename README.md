@@ -100,14 +100,6 @@ Across my repositories, you will find practical implementations of advanced engi
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shiva-Sharan&show_icons=true&theme=transparent&hide_border=true&title_color=316192&icon_color=316192" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shiva-Sharan&layout=compact&theme=transparent&hide_border=true&title_color=316192" alt="Top Languages" width="48%" />
-</div>
-
----
 
 ## 🎯 Professional Highlights
 
