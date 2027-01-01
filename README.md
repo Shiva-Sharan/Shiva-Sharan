@@ -1,8 +1,8 @@
-# ⚡ Shiva Sharan | Data & Analytics Engineer
+# ⚡ Shiva Sharan | Data Engineer Trainee
 
-> **Building scalable data systems, intelligent analytics workflows, automation pipelines, and real-world engineering solutions.**
+> **Building scalable ETL/ELT pipelines, PostgreSQL Medallion data warehouses, Python/Pandas workflows, and automated AI/IoT ingestion pipelines.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shiva-sharan-935048259)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shiva-sharan-thiramdasu-93504425a/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=vercel)](https://shiva-sharan-porfolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:shivasharan095@gmail.com)
 
@@ -10,9 +10,11 @@
 
 ## 👨‍💻 About Me
 
-I am a highly driven **Data & Analytics Engineer** focused on architecting robust data pipelines, designing scalable data warehouses, and deriving actionable intelligence through advanced analytics. My engineering philosophy revolves around building production-grade, end-to-end solutions—from raw data ingestion and transformation to sophisticated dimensional modeling and dashboarding. 
+I am a **Data Engineer Trainee** (`B.E. ECE '26`, **8.5 CGPA**) focused on turning raw, fragmented datasets into reliable data warehouses, tested SQL pipelines, and automated data workflows.
 
-With deep expertise in **SQL, Python, and modern data stack tools**, I bridge the gap between raw infrastructure and business intelligence, ensuring data quality, automation, and system reliability.
+* 🎯 **Currently:** **Data Engineer Trainee** at the **Sri Satya Sai Skill Developments Program (SSSDP)** (`Nov 2026 – Present`), building OOP Python modules, Pandas survey pipelines (`88,883` rows), PostgreSQL data normalization (`ai_clean` view, `50` queries), **Prompt Structure Evaluator**, and **Make.com** AI workflows.
+* 🏭 **Previous Internship:** **AIoT Intern at Pragyatmika Centre of Excellence – IIoT (`May 2025`)**, building edge-to-database telemetry pipelines connecting `ESP32-CAM`, `ONNX Runtime`, `OpenCV`, `MQTT`, `SQLite`, and `Flask`.
+* 🏗️ **Core Focus:** Bronze → Silver → Gold **Medallion** warehouses, **Star Schema** dimensional modeling with **SCD Type 2**, automated **25-check** SQL validation suites, and modern **dbt / DuckDB / Kestra / Docker** pipelines.
 
 ---
 
@@ -25,107 +27,115 @@ With deep expertise in **SQL, Python, and modern data stack tools**, I bridge th
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### **Data Engineering & Architecture**
+### **Data Engineering & Modeling**
+![ETL/ELT](https://img.shields.io/badge/ETL%2FELT_Pipelines-8A2BE2?style=flat-square)
+![Medallion](https://img.shields.io/badge/Medallion_Architecture-B8860B?style=flat-square)
+![Star Schema](https://img.shields.io/badge/Star_Schema_%26_SCD_Type_2-008080?style=flat-square)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![ETL/ELT](https://img.shields.io/badge/ETL_Pipelines-8A2BE2?style=flat-square)
-![Data Warehousing](https://img.shields.io/badge/Data_Warehousing-00599C?style=flat-square)
-![Dimensional Modeling](https://img.shields.io/badge/Dimensional_Modeling-008080?style=flat-square)
+![Data Quality](https://img.shields.io/badge/Data_Quality_Validation-00599C?style=flat-square)
 
-### **Orchestration, Tools & Cloud**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+### **Data Processing, Orchestration & AI Automation**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Kestra](https://img.shields.io/badge/Kestra-1A1A1A?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square&logo=make&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
+
+### **Edge Ingestion, Web Backends & Reporting**
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### **Analytics & AI**
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-FF8C00?style=flat-square)
-![ESP32-CAM](https://img.shields.io/badge/ESP32--CAM-000000?style=flat-square&logo=espressif&logoColor=white)
+---
+
+## 💼 Experience & Training
+
+### Data Engineer Trainee — Sri Satya Sai Skill Developments Program (SSSDP)
+**Nov 2026 – Present** | [Repository](https://github.com/Shiva-Sharan/SSSDP_Python_Files)
+* Built OOP Python modules (`Class.py`, `inherit.py`, Week 1–9 exercises), transaction state-flow specs (`UPI` & `ATM`), and Pandas notebooks analyzing an **`88,883`-row, `85`-column** developer survey (`results.csv`) in [`Data_Engineer/`](https://github.com/Shiva-Sharan/SSSDP_Python_Files/tree/main/Data_Engineer).
+* Structured [`SQL/ai_clean_data/`](https://github.com/Shiva-Sharan/SSSDP_Python_Files/tree/main/SQL/ai_clean_data) covering `300`-row CSV ingestion, null/text standardization into the `ai_clean` PostgreSQL view, and **`50` progressive SQL queries** (`Q1–Q50`).
+* Built **Prompt Structure Evaluator** (Google Apps Script + Gemini API `11`-criteria JSON scoring + Google Sheets logging) and **Make.com** automation scenarios (**Job Tracker** & **AI_NEWS**).
+
+### AIoT Intern — Pragyatmika Centre of Excellence – IIoT, MCET Campus
+**May 2025 | Hyderabad, India**
+* Designed and developed an edge-to-database pipeline for a real-time Smart Attendance System using Python, OpenCV, ONNX Runtime, and MQTT protocols.
+* Automated attendance event ingestion into a SQLite database (`WAL` mode) feeding a Flask monitoring dashboard and ESP32 + 16x2 I2C LCD hardware alerts.
 
 ---
 
 ## 🚀 Featured Engineering Projects
 
-### 1. [NYC Taxi Data ETL Pipeline & Orchestration](https://github.com/Shiva-Sharan/NYC-Taxi-Data-ETL-Pipeline-Data-Ingestion-Quality)
-> *A production-grade, end-to-end Data Engineering pipeline for automated ingestion, transformation, and storage of massive NYC Taxi datasets.*
+### 1. [Enterprise SQL Data Warehouse (Medallion Architecture)](https://github.com/Shiva-Sharan/DataWareHouse_Project_with_SQL)
+> *A 3-layer PostgreSQL 16 Medallion Data Warehouse integrating CRM & ERP sources into a BI-ready Star Schema.*
 
-* **Business Impact:** Automated the processing of millions of taxi trip records, ensuring high data availability and quality for downstream analytics.
-* **Architecture & Features:** Implemented modular **dbt** transformations on top of a **DuckDB** analytical engine. The entire workflow—from data extraction to testing—is orchestrated using **Kestra** and containerized via **Docker**.
+* **Architecture:** Consolidated **`~18,400` CRM/ERP customer records**, **`397` products**, and **`37` categories** across Bronze (`COPY` stored procedure) → Silver (cleansed tables) → Gold (`1` Fact + `2` Dimension views) using `ROW_NUMBER()` deduplication, `LEAD()` **SCD Type 2** tracking, and **`25` SQL quality validation checks** (`20` Silver + `5` Gold).
+* **Tech Stack:** PostgreSQL 16, SQL, Medallion Architecture, Star Schema, SCD Type 2, Stored Procedures.
+
+### 2. [NYC Taxi Data ETL Pipeline & Orchestration](https://github.com/Shiva-Sharan/NYC-Taxi-Data-ETL-Pipeline-Data-Ingestion-Quality)
+> *Automated ELT pipeline for ingestion, transformation, and quality testing of NYC Taxi trip datasets.*
+
+* **Architecture:** Automated data ingestion and analytical modeling with **dbt** on **DuckDB** and **PostgreSQL**, orchestrated via **Kestra** and containerized in **Docker**.
 * **Tech Stack:** Python, PostgreSQL, DuckDB, dbt, Docker, Kestra.
-* **Engineering Concepts:** ELT Pipelines, Data Orchestration, Automated Data Quality Testing, Containerization.
 
-### 2. [Enterprise Data Warehouse Implementation](https://github.com/Shiva-Sharan/DataWareHouse_Project_with_SQL)
-> *A highly optimized SQL-based Data Warehouse showcasing dimensional modeling and complex analytical workflows.*
+### 3. [RetailPulse Analytics Data Platform](https://github.com/Shiva-Sharan/Retail-Analytics-Data-Platform-PostgreSQL-Power-BI)
+> *Downstream PostgreSQL analytical SQL layer built over the Gold Star Schema.* · [Live App](https://retailpulse-analytics.lovable.app/)
 
-* **Business Impact:** Established a robust single source of truth for simulated enterprise datasets, drastically reducing query times for BI reporting.
-* **Architecture & Features:** Designed a complete **Star Schema**, handling complex fact and dimension tables. Engineered advanced SQL queries (window functions, CTEs) to derive rapid business intelligence metrics.
-* **Tech Stack:** SQL, Advanced Relational Databases.
-* **Engineering Concepts:** Dimensional Modeling, Star Schema, Advanced SQL Analytics, Slowly Changing Dimensions (SCD).
+* **Scale & Output:** Processed **`60,398` sales rows** (`$29.36M` total sales across `27,659` unique orders, `18,484` customers, and `295` catalog products) across **`13` SQL scripts** (`setup`, `analysis`, `reporting`) generating materialized reporting views (`gold.report_customers`, `gold.report_products`) for BI dashboards.
+* **Tech Stack:** PostgreSQL 16, SQL Window Functions, CTEs, Star Schema Views, Power BI.
 
-### 3. [Real-Time AIoT Analytics & Facial Recognition System](https://github.com/Shiva-Sharan/Smart_Attendance_System_Using_Facial_Recognition_with_ESP32-CAM)
-> *An edge-to-database analytics pipeline leveraging ESP32-CAM and computer vision for automated attendance tracking.*
+### 4. [AI Usage SQL Standardization & Survey Pipeline](https://github.com/Shiva-Sharan/SSSDP_Python_Files/tree/main/SQL/ai_clean_data)
+> *PostgreSQL data cleansing and analytical query suite paired with large-scale Pandas processing at SSSDP.*
 
-* **Business Impact:** Replaced manual entry systems with a zero-touch, automated data logging infrastructure.
-* **Architecture & Features:** Streams real-time visual data from an ESP32-CAM edge device. Uses **Python & OpenCV** for localized inference and logs structured timestamp records into an **SQLite** database for seamless dashboard integration.
-* **Tech Stack:** Python, OpenCV, SQLite, ESP32-CAM, Edge Hardware.
-* **Engineering Concepts:** Real-time Data Ingestion, Hardware/Software Integration, Computer Vision, Edge Analytics.
+* **Scope:** Cleaned a messy **`300`-row, `19`-column** survey dataset into the `ai_clean` PostgreSQL view and authored **`50` queries (`Q1–Q50`)** using `JOIN`, `UNION ALL`, CTEs, correlated subqueries, and `ROW_NUMBER()`/`RANK()` window functions—alongside an **`88,883`-row** survey analysis workflow in Pandas.
+* **Tech Stack:** PostgreSQL, Python, Pandas, NumPy, CTEs, Window Functions.
 
-### 4. [RetailPulse Analytics Pipeline](https://github.com/Shiva-Sharan/Exploratory_Data_Analytics_with_SQL)
-> *Comprehensive EDA workflows and SQL analytical queries to derive actionable insights from raw retail datasets.*
+### 5. [Prompt Structure Evaluator (Apps Script + Gemini AI)](https://github.com/Shiva-Sharan/SSSDP_Python_Files/tree/main/AI/Ravi%20Sir/Prompt_Evaluator)
+> *Serverless Gemini API prompt-evaluation web app with automated Google Sheets logging.* · [Live App](https://script.google.com/macros/s/AKfycbza5j-HQe_IasJLuB6bEcziPo6HcDBxOq7nYMFWMbq_NzzaxUL2Q_dubJ2-dPxLjh-P/exec)
 
-* **Business Impact:** Uncovered hidden sales trends and product performance metrics through rigorous data cleansing and exploratory analysis.
-* **Architecture & Features:** Built heavily optimized relational database queries to clean dirty data, aggregate metrics, and generate ready-to-visualize statistical summaries.
-* **Tech Stack:** SQL, EDA methodologies, Reporting.
-* **Engineering Concepts:** Data Cleansing, Exploratory Data Analysis, Metric Aggregation.
+* **Architecture:** Google Apps Script backend (`Code.gs`, `Index.html`) evaluating user prompts `1–10` across **`11` prompt engineering criteria** in structured JSON (`score`, `complexity_level`, `feedback`, `improved_prompt`) and appending records to Google Sheets.
+* **Tech Stack:** Google Apps Script, Gemini API, JavaScript, HTML, Google Sheets.
 
----
+### 6. [Make.com AI Automation Scenarios (`Job Tracker` & `AI_NEWS`)](https://github.com/Shiva-Sharan/SSSDP_Python_Files/tree/main/AI/Ravi%20Sir/Make.com%20Scenarios)
+> *No-code AI workflow pipelines integrating Gmail, RSS, Gemini AI, and Google Sheets.*
 
-## 🏛️ Architecture & Engineering Highlights
+* **Job Tracker (`ID: 9081618`):** `Gmail (Watch emails)` → `Google Gemini AI (Generate a response)` → `Google Sheets (POST row)`.
+* **AI_NEWS (`ID: 9508390`):** `RSS AI Feed` → `Last 24 Hours filter` → `Google Gemini AI (Generate a response)` → `Gmail (Send email)`.
 
-Across my repositories, you will find practical implementations of advanced engineering patterns:
-* **Medallion Architecture:** Structuring data flows from Bronze (Raw) to Silver (Clean) to Gold (Aggregated) layers.
-* **Modern Orchestration:** Using tools like Kestra to manage dependencies, scheduling, and error handling in ELT workflows.
-* **Dimensional Modeling:** Building robust Star Schemas optimized for high-performance read-heavy BI workloads.
-* **Data Quality Engineering:** Implementing dbt tests to enforce uniqueness, non-null constraints, and referential integrity automatically.
-* **Edge-to-Database Pipelines:** Handling real-time streaming data from IoT hardware and processing it synchronously into relational databases.
+### 7. [Smart Attendance & Edge Vision Data Pipeline](https://github.com/Shiva-Sharan/Smart_Attendance_System_Using_Facial_Recognition_with_ESP32-CAM)
+> *Edge-to-database IoT/CV pipeline with ONNX inference, MQTT feedback, and SQLite persistence.* · [Demo Video](https://drive.google.com/file/d/1XTi2sku-xXh-D-Gfc53ZzSrhLwu0CHmJ/view?usp=sharing)
+
+* **Architecture:** Streams `ESP32-CAM` HTTP video to Python inference running **`3` ONNX models** (face detection, anti-spoofing liveness, identity matching), broadcasts MQTT alerts (`broker.hivemq.com`) to an ESP32 `16x2 I2C LCD`, and persists attendance records in `SQLite` (`WAL` mode) for a `Flask` dashboard.
+* **Tech Stack:** Python, ONNX Runtime, OpenCV, MQTT, SQLite, Flask, ESP32-CAM.
 
 ---
 
-## 📊 Project Domains
+## 📜 Certifications
 
-* 🌐 **Data Engineering:** Building resilient, scalable pipelines and integrating modern data stack tools (dbt, DuckDB).
-* 📈 **Analytics Engineering:** Transforming raw data into clean, documented, and tested datasets ready for business intelligence.
-* 🤖 **AI & Edge Computing:** Integrating computer vision algorithms with hardware telemetry for real-world automation.
-* 🏗️ **Database Design:** Architecting warehouses and optimizing massive SQL queries.
-
----
-
-
-## 🎯 Professional Highlights
-
-* **End-to-End Ownership:** Proven ability to take a project from an ambiguous problem statement through architecture design to deployment.
-* **Architecture-Level Thinking:** Prioritizing scalability, maintainability, and clean code principles over quick scripts.
-* **Cross-Domain Adaptability:** Comfortable navigating hardware (IoT), software development (Python/TypeScript), and data engineering (SQL/dbt).
-* **Business-Centric Engineering:** Always focusing on the *why*—ensuring every pipeline built translates to tangible business value and operational efficiency.
-
----
-
-## 🔮 Current Focus
-
-* **Cloud-Native Data Systems:** Exploring AWS/GCP data primitives.
-* **Streaming Architectures:** Expanding from batch processing to real-time event streaming (Kafka/Spark).
-* **Advanced Analytics Engineering:** Deepening knowledge in dbt macros, Jinja templating, and CI/CD for data.
+* 🏅 **[Associate Data Engineer in SQL](https://www.datacamp.com/certificate/DEA0014196585995)** — DataCamp
+* 📊 **[Data Analyst Associate](https://www.datacamp.com/certificate/DAA0010001180452)** — DataCamp
+* 💼 **[Data Analytics Job Simulation](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_68fa46289c9fc4a9a2ca4610_1776015344223_completion_certificate.pdf)** — Deloitte Australia (Forage)
+* 🗄️ **[SQL (Basic)](https://www.hackerrank.com/certificates/iframe/3e6406930f21)** — HackerRank
+* 🐍 **[Python Certification](https://simpli-web.app.link/e/nSKamTOk12b)** — Simplilearn
+* 🌐 **[Networking Basics Certification](https://www.netacad.com/certificates/?issuanceId=907b017c-cf5a-4e82-a470-1fe994b663f5)** — Cisco Networking Academy
+* 🤖 **Artificial Intelligence of Things (AIoT)** & **Intro to Industry Workflow in Physical Design** — Industry Training
 
 ---
 
 ## 📫 Let's Connect
 
-Looking to discuss data architecture, analytics engineering, or potential opportunities? My inbox is always open.
+Open to **Data Engineer Trainee** and entry-level **Data Engineering** opportunities.
 
 * **Email:** [shivasharan095@gmail.com](mailto:shivasharan095@gmail.com)
-* **LinkedIn:** [linkedin.com/in/shiva-sharan-935048259](https://linkedin.com/in/shiva-sharan-935048259)
-* **Portfolio:** [Visit My Live Portfolio](https://shiva-sharan-porfolio.vercel.app/)
+* **LinkedIn:** [linkedin.com/in/shiva-sharan-thiramdasu-93504425a](https://www.linkedin.com/in/shiva-sharan-thiramdasu-93504425a/)
+* **Portfolio:** [shiva-sharan-porfolio.vercel.app](https://shiva-sharan-porfolio.vercel.app/)
 
 ---
 <div align="center">
-  <sub>Built with precision and passion. Architecting the future of data.</sub>
+  <sub>Built with precision and passion. Architecting reliable data pipelines and analytics systems.</sub>
 </div>
